@@ -1,1 +1,1 @@
-
+16.12.26 today was a mess, i have literally never struggled with code this bad. i thought it would be way easier. i tried 5 different design prototypes today and none of them feel right. also need to start learning c++ for a personal thing im working on. tomorrow will be better. i will also attach the interim survey results tomorrow. ps i AM happy
