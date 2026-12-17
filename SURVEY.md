@@ -12,4 +12,10 @@ Here are the links to the **Google Forms** - you can fill them out anytime, rega
 ---
 ## RESULTS & STATS
 
-*Coming soon.....*
+| english version res | rus version res |
+| :---: | :---: |
+| <img width="380" alt="Screenshot 2026-12-17 154728" src="https://github.com/user-attachments/assets/4beab569-62a8-4219-a7ca-d9f16fe70ef8" /> | <img width="380" alt="Screenshot 2026-12-17 154818" src="https://github.com/user-attachments/assets/43270b0b-3274-4048-855a-3f9983929a8c" /> |
+| <img width="380" alt="Screenshot 2026-12-17 154738" src="https://github.com/user-attachments/assets/d19d7b81-1b93-4118-a799-41b9c62a2121" /> | <img width="380" alt="Screenshot 2026-12-17 154804" src="https://github.com/user-attachments/assets/900fc2e3-9926-4e41-90cb-737ebc86be82" /> |
+
+
+
