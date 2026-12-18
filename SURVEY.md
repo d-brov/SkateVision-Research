@@ -19,3 +19,4 @@ Here are the links to the **Google Forms** - you can fill them out anytime, rega
 
 
 
+i am periodically sharing these surveys in different figure skating chats, so data collection is pretty active right now, and i will be updating this section from time to time too
