@@ -17,3 +17,4 @@ Stand with heels, glutes, shoulder blades, and the back of your head lightly tou
 
 
 
+# i will add more soon
