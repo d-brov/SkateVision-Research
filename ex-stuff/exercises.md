@@ -5,5 +5,15 @@ Eccentric single-leg calf lowers
 
 Stand with the ball of one foot on the edge of a low step or thick mat. Push up onto high releve using both feet, lift your free foot off, and take four full seconds to lower your landing heel below the step level. Keep your ankle neutral without rolling onto the outer edge of the foot.
 
+---
+Pallof anti-rotation press
+
+Anchor a resistance band at chest height and stand sideways to the anchor with knees slightly bent. Hold the handle at the center of your sternum and press straight forward until elbows lock, resisting the band trying to twist your torso. This trains the exact bracing needed to stop over-rotation cleanly on landing check.
+
+---
+Vertical air-position wall holds
+
+Stand with heels, glutes, shoulder blades, and the back of your head lightly touching a flat wall. Cross your ankles in your jump wrap, press your arms firmly against your ribs, and rise onto the balls of your feet without letting your lower back arch away from the wall. 
+
 
 
