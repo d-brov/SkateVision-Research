@@ -15,6 +15,9 @@ Vertical air-position wall holds
 
 Stand with heels, glutes, shoulder blades, and the back of your head lightly touching a flat wall. Cross your ankles in your jump wrap, press your arms firmly against your ribs, and rise onto the balls of your feet without letting your lower back arch away from the wall. 
 
+---
+Single-leg lateral skate bounds
 
+Push off laterally from one leg across the mat and land on the opposite foot with your torso tall and hips square. Absorb the landing through your hip and ankle while holding your free leg behind in a clean check line before pushing back.
 
 # i will add more soon
