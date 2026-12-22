@@ -24,3 +24,7 @@ It also stores research on figure skating injuries and why they develop, along w
 > * **Skater surveys:** Anonymous poll stats on training loads, recovery, and common injuries.
 > * **Injury research:** Notes on why skating injuries develop and how landing mechanics play a role.
 > * **Dev updates & files:** Progress logs, build notes, and occasional standalone system files.
+
+
+upd
+!survey results will be in another repository and they are already there! also so excited to upload some site info, so waiting for it
