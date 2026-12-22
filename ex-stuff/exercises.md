@@ -20,4 +20,9 @@ Single-leg lateral skate bounds
 
 Push off laterally from one leg across the mat and land on the opposite foot with your torso tall and hips square. Absorb the landing through your hip and ankle while holding your free leg behind in a clean check line before pushing back.
 
+---
+Dead-bug opposite reach
+
+Lie on your back with knees bent at 90 degrees over hips and arms pointing straight up. Exhale slowly as you extend one leg and the opposite arm toward the floor, stopping before your lower back lifts off the mat. Builds deep pelvic control for clean takeoff transfer.
+
 # i will add more soon
