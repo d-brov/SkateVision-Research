@@ -25,4 +25,9 @@ Dead-bug opposite reach
 
 Lie on your back with knees bent at 90 degrees over hips and arms pointing straight up. Exhale slowly as you extend one leg and the opposite arm toward the floor, stopping before your lower back lifts off the mat. Builds deep pelvic control for clean takeoff transfer.
 
+---
+Barefoot single-leg clock reaches
+
+Stand barefoot on one slightly bent knee with your arch lifted. Reach your free foot gently toward 12, 2, 4, 6, 8, and 10 o'clock without putting weight onto the reaching toe. This wakes up deep ankle stabilizers before lacing up stiff skating boots.
+
 # i will add more soon
