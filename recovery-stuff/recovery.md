@@ -33,4 +33,11 @@ Eat a balanced meal containing carbohydrates and protein within 45 to 60 minutes
 Cold-rink hydration
 
 Cool rink air masks sweat loss. Sip water consistently before, during, and after practice so muscle elasticity and focus stay steady through the final minutes.
+
+---
+(((((sleep also here))))
+
+8 to 9 hours of deep sleep
+
+Growth hormone release and motor-skill consolidation happen during deep sleep. Consistent bedtimes protect both joint recovery and jump timing consistency.
 # i will add more soon
