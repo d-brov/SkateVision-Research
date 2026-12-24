@@ -23,4 +23,14 @@ Slide your back down a wall until knees are bent around 60 degrees with shins ve
 Isometric calf raise hold for Achilles support
 
 Rise halfway onto the balls of both feet with knees straight and hold steady for 30 to 45 seconds for 4 rounds. Keep ankles neutral and avoid bouncing at the top or bottom.
+
+---
+Post-practice refueling window
+
+Eat a balanced meal containing carbohydrates and protein within 45 to 60 minutes after leaving the ice to replenish muscle glycogen and start tissue repair.
+
+---
+Cold-rink hydration
+
+Cool rink air masks sweat loss. Sip water consistently before, during, and after practice so muscle elasticity and focus stay steady through the final minutes.
 # i will add more soon
