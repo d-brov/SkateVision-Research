@@ -30,4 +30,10 @@ Barefoot single-leg clock reaches
 
 Stand barefoot on one slightly bent knee with your arch lifted. Reach your free foot gently toward 12, 2, 4, 6, 8, and 10 o'clock without putting weight onto the reaching toe. This wakes up deep ankle stabilizers before lacing up stiff skating boots.
 
+---
+One-leg hip hinge to knee up
+
+Stand on one leg with a soft knee, lean your chest forward while lifting your back leg straight behind you until your body makes a flat line. Come back up fast and pull that knee up high in front of you without twisting your hips. Helps keep your back leg steady on spirals and gives more push on jump takeoffs.
+
+
 # i will add more soon
