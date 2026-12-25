@@ -39,5 +39,15 @@ Cool rink air masks sweat loss. Sip water consistently before, during, and after
 
 8 to 9 hours of deep sleep
 
-Growth hormone release and motor-skill consolidation happen during deep sleep. Consistent bedtimes protect both joint recovery and jump timing consistency.
+---
+Adductor rock-backs (groin release)
+
+Start on all fours, extend one leg straight out to the side with the foot flat on the floor, and slowly sit your hips back toward your heel. Pause for 2 to 3 seconds at the stretch, return forward, and repeat 8 to 10 times per side to relieve inner thigh tightness from crossovers and deep edges.
+
+---
+Supine thoracic twist with foam roller
+
+Lie on your side with your top knee bent at 90 degrees resting on a foam roller or folded mat so your lower back stays locked. Reach your top arm across your body toward the floor behind you, hold for 3 deep breaths, and do 6 reps per side to decompress the spine after jumps and spins.
+
+
 # i will add more soon
